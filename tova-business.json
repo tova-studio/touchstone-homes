@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-04T02:40:25.181Z",
+  "slug": "touchstonehomes",
+  "name": "Touchstone Homes",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Builders & carpenters",
+    "niche": "builders & carpenters",
+    "group": "Trades & construction"
+  },
+  "contact": {
+    "phone": "+64272206558",
+    "email": "office@touchstonehomes.co.nz",
+    "address": "49 Prestons Park Dr, Christchurch",
+    "hours": [
+      "Wednesday to Sunday 12 - 4pm"
+    ]
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/495362660958480"
+  },
+  "about": {
+    "overview": "We would love to show you around our fabulous showhomes in Prestons Park, there is nothing like having a guided tour and chat about your specific vision. Getting to know you is the first step in making your build the very best it can be!",
+    "tagline": "Touchstone Homes",
+    "services": [
+      "Enjoy a stress-free build…"
+    ]
+  },
+  "before": {
+    "url": "https://www.touchstonehomes.co.nz/",
+    "domain": "touchstonehomes.co.nz",
+    "finalUrl": "https://touchstonehomes.co.nz/",
+    "title": "Touchstone Homes | Explore a new way of living",
+    "pages": 11,
+    "score": 52,
+    "assessedAt": "2026-12-03T14:26:21.614Z",
+    "issues": [
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "stale-copyright",
+        "title": "Looks out of date",
+        "evidence": "Footer copyright reads 2021, 5 years ago."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      },
+      {
+        "id": "img-alt",
+        "title": "Images missing descriptions",
+        "evidence": "6 of 6 images have no alt text (accessibility and SEO)."
+      },
+      {
+        "id": "no-schema",
+        "title": "No local-business search markup",
+        "evidence": "No structured data, so Google has less to show for the business."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/touchstone-homes/",
+    "repoUrl": "https://github.com/tova-studio/touchstone-homes",
+    "generator": "claude",
+    "accent": "#f78da7",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-04T02:40:25.181Z"
+  }
+}
